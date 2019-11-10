@@ -1,0 +1,10 @@
+Welcome to the hello-world- wiki!
+1.创建一个存储库
+存储库通常用于组织单个项目。
+存储库可以包含文件夹，文件，视频，图像，电子表和数据集
+在右上角，您的头像或identicon旁边，单击并选择New repository。
+命名您的存储库hello-world。
+写一个简短的描述。
+选择使用自述文件初始化此存储库。
+new-repo-form
+点击创建存储库。
